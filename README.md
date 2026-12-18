@@ -7,8 +7,9 @@
 | 技能 | 做什么 |
 | --- | --- |
 | [keep-real](skills/keep-real/SKILL.md) | 把一篇文章里的大观点按权威材料重新看一遍。情绪句单独标出。每个大观点标明合理或不合理，并写上原因和出处。 |
+| [keyboard-weather](skills/keyboard-weather/SKILL.md) | 用回滚、夜里提交和反复改动给仓库出一份键盘天气预报，指出哪条需求、哪个文件、哪组改动太密，需要先审视再动手。 |
 
-在对话里点名 `keep-real`，把要看的文章贴进去。
+在对话里点名技能。`keep-real` 要附上文章。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。
 
 ## 新增一个技能
 
