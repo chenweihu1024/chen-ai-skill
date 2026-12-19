@@ -15,8 +15,9 @@
 | [frontend-interview](skills/frontend-interview/SKILL.md) | 前端模拟面试，流程与打分相同，题目围绕 JavaScript、浏览器、框架和工程化。 |
 | [ai-fullstack-interview](skills/ai-fullstack-interview/SKILL.md) | AI 全栈模拟面试，约 10 题覆盖前端、后端和模型应用。 |
 | [android-interview](skills/android-interview/SKILL.md) | Android 客户端模拟面试，流程与打分相同，题目围绕生命周期、Handler、性能和稳定性。 |
+| [function-check](skills/function-check/SKILL.md) | 只检查未提交改动里的函数：输入输出是否符合预期，有没有边界问题和会中断运行的异常。只提醒，不改代码。 |
 
-在对话里点名技能。`keep-real` 要附上文章。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能点名后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。
+在对话里点名技能。`keep-real` 要附上文章。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能点名后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。`function-check` 只看当前工作区还没提交的函数改动，检查完只提醒，不改代码。
 
 ## 新增一个技能
 
