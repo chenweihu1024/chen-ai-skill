@@ -8,8 +8,15 @@
 | --- | --- |
 | [keep-real](skills/keep-real/SKILL.md) | 把一篇文章里的大观点按权威材料重新看一遍。情绪句单独标出。每个大观点标明合理或不合理，并写上原因和出处。 |
 | [keyboard-weather](skills/keyboard-weather/SKILL.md) | 用回滚、夜里提交和反复改动给仓库出一份键盘天气预报，指出哪条需求、哪个文件、哪组改动太密，需要先审视再动手。 |
+| [java-acceptance](skills/java-acceptance/SKILL.md) | 按复述与人眼、三类测试、静态检查、安全、可观测性、灰度回滚，验收任意 Java 改动。 |
+| [kotlin-acceptance](skills/kotlin-acceptance/SKILL.md) | 同样六个维度验收 Kotlin 改动，并额外看空安全、平台类型和协程取消。 |
+| [java-backend-interview](skills/java-backend-interview/SKILL.md) | Java 后端模拟面试。先选校招、3 年或 5 年，可附简历，约 10 题后可选算法，再按 60/40 打分。 |
+| [ai-agent-interview](skills/ai-agent-interview/SKILL.md) | AI Agent 开发模拟面试，流程与打分相同，题目围绕 Agent、RAG 和工具调用。 |
+| [frontend-interview](skills/frontend-interview/SKILL.md) | 前端模拟面试，流程与打分相同，题目围绕 JavaScript、浏览器、框架和工程化。 |
+| [ai-fullstack-interview](skills/ai-fullstack-interview/SKILL.md) | AI 全栈模拟面试，约 10 题覆盖前端、后端和模型应用。 |
+| [android-interview](skills/android-interview/SKILL.md) | Android 客户端模拟面试，流程与打分相同，题目围绕生命周期、Handler、性能和稳定性。 |
 
-在对话里点名技能。`keep-real` 要附上文章。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。
+在对话里点名技能。`keep-real` 要附上文章。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能点名后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。
 
 ## 新增一个技能
 
