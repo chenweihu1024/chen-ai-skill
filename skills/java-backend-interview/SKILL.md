@@ -5,9 +5,9 @@ description: >-
   to pick campus junior, 3-year senior, or 5-year expert, optionally uses
   a resume, asks about ten questions, reviews each answer, offers a Hot 100
   algorithm round, then scores knowledge 60 and algorithm 40. Use when the
-  user invokes java-backend-interview or asks to practice a Java backend
-  interview.
-disable-model-invocation: true
+  user wants to practice or sit a Java backend interview, including
+  我想面试 Java 后端, 模拟面试 Java, Java 后端面试题, 面一下 Java, 校招 Java,
+  or java-backend-interview.
 ---
 
 # java-backend-interview

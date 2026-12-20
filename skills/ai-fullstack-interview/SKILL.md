@@ -5,9 +5,9 @@ description: >-
   to pick campus junior, 3-year senior, or 5-year expert, optionally uses a
   resume, asks about ten questions spanning frontend, backend, and LLM
   application work, reviews each answer, offers a Hot 100 algorithm round,
-  then scores knowledge 60 and algorithm 40. Use when the user invokes
-  ai-fullstack-interview or asks to practice an AI fullstack interview.
-disable-model-invocation: true
+  then scores knowledge 60 and algorithm 40. Use when the user wants to
+  practice or sit an AI fullstack interview, including 我想面试 AI 全栈,
+  模拟面试全栈, AI 全栈面试题, 面一下 AI 全栈, or ai-fullstack-interview.
 ---
 
 # ai-fullstack-interview

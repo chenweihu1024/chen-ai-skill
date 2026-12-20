@@ -5,10 +5,10 @@ description: >-
   For each changed function, checks whether inputs and outputs match the
   expected contract, which boundary cases are unhandled, and whether a
   runtime exception could stop the program. Read-only: reports risks and
-  does not edit code. Use when the user invokes function-check, asks to
-  check uncommitted functions, or wants a method-level review of local
-  changes in any mainstream language.
-disable-model-invocation: true
+  does not edit code. Use when the user asks to check uncommitted or local
+  function changes for wrong inputs, outputs, boundary cases, or runtime
+  exceptions, including 检查未提交的改动, 看看这些函数有没有问题, 方法有没有边界问题,
+  会不会空指针, 帮我看下刚改的函数, or function-check.
 ---
 
 # function-check

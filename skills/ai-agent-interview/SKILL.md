@@ -5,9 +5,10 @@ description: >-
   candidate to pick campus junior, 3-year senior, or 5-year expert,
   optionally uses a resume, asks about ten questions on agents, RAG, tools,
   and evaluation, reviews each answer, offers a Hot 100 algorithm round,
-  then scores knowledge 60 and algorithm 40. Use when the user invokes
-  ai-agent-interview or asks to practice an AI agent engineer interview.
-disable-model-invocation: true
+  then scores knowledge 60 and algorithm 40. Use when the user wants to
+  practice or sit an AI agent engineer interview, including 我想面试 AI Agent,
+  我想面试 Agent 开发, 模拟面试 Agent, Agent 面试题, 面一下大模型应用, or
+  ai-agent-interview.
 ---
 
 # ai-agent-interview

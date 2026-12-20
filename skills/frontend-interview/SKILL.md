@@ -5,9 +5,9 @@ description: >-
   pick campus junior, 3-year senior, or 5-year expert, optionally uses a
   resume, asks about ten questions on JavaScript, browser, CSS, and
   frameworks, reviews each answer, offers a Hot 100 algorithm round, then
-  scores knowledge 60 and algorithm 40. Use when the user invokes
-  frontend-interview or asks to practice a frontend interview.
-disable-model-invocation: true
+  scores knowledge 60 and algorithm 40. Use when the user wants to practice
+  or sit a frontend interview, including 我想面试前端, 模拟面试前端, 前端面试题,
+  面一下前端, 前端工程师面试, or frontend-interview.
 ---
 
 # frontend-interview

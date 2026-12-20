@@ -7,10 +7,11 @@ description: >-
   they test; static checks catch style drift; a security pass covers
   secrets, injection, sensitive data, authorization, and log redaction;
   observability is present; release needs a gray rollout and a five-minute
-  rollback. Use when the user invokes kotlin-acceptance, asks to 验收 Kotlin,
-  or wants an AI-written Kotlin feature reviewed before merge. Applies to
-  any Kotlin project, including Android and backends.
-disable-model-invocation: true
+  rollback. Use when the user wants a Kotlin change, feature, or pull
+  request reviewed before merge, including 验收这段 Kotlin, 帮我验收这个功能,
+  Kotlin 代码怎么验收, 这段 Kotlin 能不能合, AI 写的 Kotlin 靠不靠谱, or
+  kotlin-acceptance. Applies to any Kotlin project, including Android and
+  backends.
 ---
 
 # kotlin-acceptance

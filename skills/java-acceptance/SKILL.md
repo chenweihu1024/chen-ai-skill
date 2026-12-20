@@ -7,10 +7,10 @@ description: >-
   test; static checks catch style drift; a security pass covers secrets,
   injection, sensitive data, authorization, and log redaction;
   observability is present; release needs a gray rollout and a five-minute
-  rollback. Use when the user invokes java-acceptance, asks to 验收 Java,
-  or wants an AI-written Java feature reviewed before merge. Applies to
-  any Java project, not only backends.
-disable-model-invocation: true
+  rollback. Use when the user wants a Java change, feature, or pull
+  request reviewed before merge, including 验收这段 Java, 帮我验收这个功能,
+  Java 代码怎么验收, 这段 Java 能不能合, AI 写的 Java 靠不靠谱, or
+  java-acceptance. Applies to any Java project, not only backends.
 ---
 
 # java-acceptance

@@ -3,10 +3,10 @@ name: keep-real
 description: >-
   Filters a user-supplied article into an objective, critical text. Marks
   emotional wording, then labels each major claim 合理 or 不合理 with reasons
-  and authoritative evidence. Use when the user invokes keep-real, asks to
-  keep a document real, strip subjective tone, or check whether opinions in
-  a news piece or technical article are supported or refuted.
-disable-model-invocation: true
+  and authoritative evidence. Use when the user pastes or points at an
+  article, news piece, or technical write-up and asks whether it is true,
+  objective, or supported, including 这篇文章靠谱吗, 帮我看看这篇, 去掉情绪,
+  哪些观点站得住, 客观审视, or keep-real.
 ---
 
 # keep-real

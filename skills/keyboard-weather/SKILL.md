@@ -4,10 +4,11 @@ description: >-
   Forecasts a repository's keyboard weather from revert rate, night-commit
   share, and files or requirements edited back and forth. Tells the user
   when a requirement, a file, or a set of changes is churning too fast and
-  should be scrutinized before more edits. Use when the user invokes
-  keyboard-weather, asks for 键盘天气, or asks whether a file, requirement,
-  or change set is being rewritten too often.
-disable-model-invocation: true
+  should be scrutinized before more edits. Use when the user asks what they
+  have been changing lately, which files changed most, whether a file or
+  requirement is being rewritten too often, or whether recent commits are
+  unstable, including 我最近主要改动哪些文件, 最近改了什么, 这个文件改太多次了,
+  提交很乱, 键盘天气, or keyboard-weather.
 ---
 
 # keyboard-weather

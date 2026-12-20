@@ -5,9 +5,10 @@ description: >-
   candidate to pick campus junior, 3-year senior, or 5-year expert,
   confirms AI experience before questions, optionally uses a resume, asks
   about ten questions, reviews each answer, offers a Hot 100 algorithm
-  round, then scores knowledge 60 and algorithm 40. Use when the user
-  invokes android-interview or asks to practice an Android interview.
-disable-model-invocation: true
+  round, then scores knowledge 60 and algorithm 40. Use when the user wants
+  to practice or sit an Android client interview, including 我想面试 Android,
+  我想面试安卓, 模拟面试 Android, Android 面试题, 面一下客户端, or
+  android-interview.
 ---
 
 # android-interview
