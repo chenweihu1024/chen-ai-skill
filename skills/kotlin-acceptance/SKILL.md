@@ -18,7 +18,17 @@ description: >-
 
 验收一段 Kotlin 改动。AI 负责写，这次负责判断它能不能活着上线。六个维度按顺序过，前一个没过，不把后面的「看起来没问题」当成通过。
 
-Kotlin 特有的看点见 [checklist.md](checklist.md)。输出对照见 [examples.md](examples.md)。
+Kotlin 特有的看点见 [checklist.md](checklist.md)。输出对照见 [examples.md](examples.md)。静态和安全自查里能扫到的项，先跑脚本。
+
+## 脚本
+
+在本仓库根目录执行，只读：
+
+```bash
+python3 skills/kotlin-acceptance/scripts/scan_kotlin.py /path/to/changed/kotlin/files
+```
+
+需要机器可读结果时加 `--json`。脚本只扫 `println`、`!!`、`lateinit`、`GlobalScope`、写死密钥和 SQL 模板拼接。项目已有的 detekt、ktlint 等仍要另跑。脚本不改代码。
 
 ## 身份
 
@@ -41,8 +51,8 @@ Kotlin 特有的看点见 [checklist.md](checklist.md)。输出对照见 [exampl
 2. 复述执行流程、边界、异常、协程取消、资源释放。代码里没有的处理，明说「没有」。
 3. 人眼只盯边界、异常分支、资源释放。Kotlin 还要看 `!!`、`lateinit` 未初始化就用、平台类型。
 4. 按契约列出异常输入、并发、重复执行三类用例，对照现有测试写缺口。
-5. 跑项目已有的静态检查。命名漂移、日志风格、`println`、魔法值、复杂度，列为打回项。
-6. 安全自查五条：secret、注入、敏感信息、越权、日志脱敏。
+5. 跑项目已有的静态检查，并运行 `python3 skills/kotlin-acceptance/scripts/scan_kotlin.py`，范围是这次验收的文件。命名漂移、日志风格、`println`、魔法值、复杂度，列为打回项。脚本扫到的 `!!`、`lateinit`、`GlobalScope` 写进人眼或资源结论。
+6. 安全自查五条：secret、注入、敏感信息、越权、日志脱敏。脚本扫到的写死密钥和 SQL 模板拼接必须写进证据。
 7. 检查关键路径日志、核心指标、异常告警。
 8. 回答上线出问题能否在五分钟内切回。
 9. 任一维度打回或答不上来，总结论写「不合」。

@@ -13,7 +13,17 @@ description: >-
 
 根据用户给出的 Manifest 和相关代码，列出危险权限、每项实际在什么时候用，以及应用商店说明里容易漏写的项。不替用户提交商店材料，不把代码里没出现的采集写成已经发生。
 
-危险权限怎么认、商店说明容易漏哪些，见 [permissions.md](permissions.md)。对照输出见 [examples.md](examples.md)。
+危险权限怎么认、商店说明容易漏哪些，见 [permissions.md](permissions.md)。对照输出见 [examples.md](examples.md)。Manifest 先用脚本扫一遍。
+
+## 脚本
+
+在本仓库根目录执行，只读：
+
+```bash
+python3 skills/permission-privacy/scripts/scan_manifest.py /path/to/AndroidManifest.xml --code-root /path/to/app
+```
+
+只有清单、没有代码时，省略 `--code-root`。需要机器可读结果时加 `--json`。脚本不改 Manifest，也不改代码。
 
 ## 身份
 
@@ -32,8 +42,8 @@ description: >-
 
 ## 步骤
 
-1. 读 Manifest：包名、`uses-permission`、`uses-feature`、组件上的 `android:exported`、以及与权限相关的 `meta-data`。有合并清单就以合并清单为准。
-2. 按 [permissions.md](permissions.md) 筛出危险权限。每项记下：是否声明、`maxSdkVersion`、是否只在部分组件使用。
+1. 把 Manifest 存成文件后，运行 `python3 skills/permission-privacy/scripts/scan_manifest.py`。有合并清单就扫合并清单。脚本列出包名、危险权限、普通权限和 `exported`。
+2. 按 [permissions.md](permissions.md) 核对脚本筛出的危险权限。每项记下：是否声明、`maxSdkVersion`、是否只在部分组件使用。脚本失败就停，不改用手抄充数。
 3. 读相关代码：运行时申请、权限说明弹窗、调用相机、定位、麦克风、通讯录、存储或媒体、蓝牙、通知、后台定位的位置。把每项危险权限对上实际调用时机。
 4. 查漏：代码或依赖表现出某能力，清单没有对应权限，标【用了未声明】。清单有、代码和用户说明都看不到使用，标【声明了未见使用】。
 5. 对照商店说明。按 [permissions.md](permissions.md) 列出容易漏写的项：每项权限的使用目的、收集的信息种类、第三方 SDK、账号注销、后台定位或后台使用。用户给了草稿，就标已写或漏写。

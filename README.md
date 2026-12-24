@@ -4,18 +4,7 @@
 
 在AI时代潮流下编码能力不再是硬核瓶颈，能够利用AI赋能，解决实际的业务/生活问题，才是AI时代下要不断思考的命题。
 
-## 生活类
-
-| 技能 | 做什么 |
-| --- | --- |
-| [keep-real](skills/keep-real/SKILL.md) | 把一篇文章里的大观点按权威材料重新看一遍。情绪句单独标出。每个大观点标明合理或不合理，并写上原因和出处。 |
-| [bill-check](skills/bill-check/SKILL.md) | 核对外卖、水电、信用卡、医院收费等明细。标出重复扣款、未点项目、和上次差太多的金额，并写出该找谁、要准备哪些凭证。医院收费只做信息整理，不能替代医生、收费处或医保部门的意见。 |
-| [terms-skim](skills/terms-skim/SKILL.md) | 速读租房合同、会员协议、保险条款。只抽出自动续费、退订、违约金、通知期限，并给出签字前要问的问题。只做信息整理，不能替代律师、出租方、平台或保险公司的意见。 |
-| [chat-todo](skills/chat-todo/SKILL.md) | 从微信或短信里抽出谁答应了什么、截止日期、还缺什么材料，整理成今天要回的几条。 |
-| [return-window](skills/return-window/SKILL.md) | 按购买日期、平台、商品类型，算出还能不能退、要不要保留包装和发票、超时后还能走哪条路。只做信息整理，不能替代平台、商家或消费者协会的意见。 |
-| [appliance-check](skills/appliance-check/SKILL.md) | 冰箱不制冷、洗衣机不排水等故障，只给断电后能做的安全检查，并写明什么情况必须停手找维修。不教拆机，不给危险操作。 |
-
-## 开发技术类
+## 技术类
 
 | 技能 | 做什么 |
 | --- | --- |
@@ -28,6 +17,19 @@
 | [upgrade-impact](skills/upgrade-impact/SKILL.md) | 升 targetSdk、换依赖或改 Gradle 之后，列出行为可能变化的点和需要回归的页面。 |
 | [package-size](skills/package-size/SKILL.md) | 根据 APK 或 AAB 的分析结果，指出体积涨在哪一类资源或库，以及优先能减的部分。 |
 | [compat-regress](skills/compat-regress/SKILL.md) | 针对一次改动，列出要覆盖的系统版本、屏幕和常见厂商行为。 |
+| [火眼金睛](skills/sharp-eye/SKILL.md) | 凝练一篇技术文章，极致压缩，快速揪出核心问题和核心观点，不揪着发散的技术细节不放。 |
+| [项目大师](skills/project-master/SKILL.md) | 根据导入的项目文件，快速分析主要功能和主要语言分布，判断是 Android、iOS 还是其他类型。抓项目方向，不抓业务细节。扫描用仓库根目录的只读 Python 脚本。 |
+
+## 生活类
+
+| 技能 | 做什么 |
+| --- | --- |
+| [keep-real](skills/keep-real/SKILL.md) | 把一篇文章里的大观点按权威材料重新看一遍。情绪句单独标出。每个大观点标明合理或不合理，并写上原因和出处。 |
+| [bill-check](skills/bill-check/SKILL.md) | 核对外卖、水电、信用卡、医院收费等明细。标出重复扣款、未点项目、和上次差太多的金额，并写出该找谁、要准备哪些凭证。医院收费只做信息整理，不能替代医生、收费处或医保部门的意见。 |
+| [terms-skim](skills/terms-skim/SKILL.md) | 速读租房合同、会员协议、保险条款。只抽出自动续费、退订、违约金、通知期限，并给出签字前要问的问题。只做信息整理，不能替代律师、出租方、平台或保险公司的意见。 |
+| [chat-todo](skills/chat-todo/SKILL.md) | 从微信或短信里抽出谁答应了什么、截止日期、还缺什么材料，整理成今天要回的几条。 |
+| [return-window](skills/return-window/SKILL.md) | 按购买日期、平台、商品类型，算出还能不能退、要不要保留包装和发票、超时后还能走哪条路。只做信息整理，不能替代平台、商家或消费者协会的意见。 |
+| [appliance-check](skills/appliance-check/SKILL.md) | 冰箱不制冷、洗衣机不排水等故障，只给断电后能做的安全检查，并写明什么情况必须停手找维修。不教拆机，不给危险操作。 |
 
 ## 面试类
 
@@ -39,7 +41,7 @@
 | [ai-fullstack-interview](skills/ai-fullstack-interview/SKILL.md) | AI 全栈模拟面试，约 10 题覆盖前端、后端和模型应用。 |
 | [android-interview](skills/android-interview/SKILL.md) | Android 客户端模拟面试，流程与打分相同，题目围绕生命周期、Handler、性能和稳定性。 |
 
-这些技能可以点名，也可以在说到相关事情时自动用上。例如「这篇文章靠谱吗」会用到 `keep-real`，「核对账单」会用到 `bill-check`，「看看这份租房合同」会用到 `terms-skim`，「今天要回哪几条」会用到 `chat-todo`，「还能退吗」会用到 `return-window`，「冰箱不制冷」会用到 `appliance-check`，「我最近主要改动哪些文件」会用到 `keyboard-weather`，「我想面试 Java 后端」会用到对应的面试技能，「检查未提交的改动」会用到 `function-check`，「看看这段崩溃栈」会用到 `crash-triage`，「列一下权限清单」会用到 `permission-privacy`，「升了 targetSdk 要回归什么」会用到 `upgrade-impact`，「包体积涨在哪」会用到 `package-size`，「这次改动要测哪些机型」会用到 `compat-regress`。`keep-real` 要附上文章。`bill-check` 要附上明细。`terms-skim` 要附上合同或条款原文。`chat-todo` 要附上聊天或短信，并最好说明今天日期。`return-window` 要给出购买或签收日期、平台和商品类型。`appliance-check` 要说明家电和现象。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能开始后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。`function-check` 只看当前工作区还没提交的函数改动，检查完只提醒，不改代码。`crash-triage` 要附上 logcat 或崩溃栈。`permission-privacy` 要附上 Manifest，最好同时附上相关代码和商店说明草稿。`upgrade-impact` 要给出 targetSdk、依赖或 Gradle 的前后版本。`package-size` 要附上 APK 或 AAB 的分析结果。`compat-regress` 要说明这一次改了什么，并最好给出 minSdk、targetSdk 和现有机型。
+这些技能可以点名，也可以在说到相关事情时自动用上。例如「这篇文章靠谱吗」会用到 `keep-real`，「核对账单」会用到 `bill-check`，「看看这份租房合同」会用到 `terms-skim`，「今天要回哪几条」会用到 `chat-todo`，「还能退吗」会用到 `return-window`，「冰箱不制冷」会用到 `appliance-check`，「我最近主要改动哪些文件」会用到 `keyboard-weather`，「我想面试 Java 后端」会用到对应的面试技能，「检查未提交的改动」会用到 `function-check`，「看看这段崩溃栈」会用到 `crash-triage`，「列一下权限清单」会用到 `permission-privacy`，「升了 targetSdk 要回归什么」会用到 `upgrade-impact`，「包体积涨在哪」会用到 `package-size`，「这次改动要测哪些机型」会用到 `compat-regress`，「火眼金睛」或「这篇文章在说什么」会用到 `sharp-eye`，「项目大师」或「这是什么项目」会用到 `project-master`。`keep-real` 要附上文章。`bill-check` 要附上明细。`terms-skim` 要附上合同或条款原文。`chat-todo` 要附上聊天或短信，并最好说明今天日期。`return-window` 要给出购买或签收日期、平台和商品类型。`appliance-check` 要说明家电和现象。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能开始后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。`function-check` 只看当前工作区还没提交的函数改动，检查完只提醒，不改代码。`crash-triage` 要附上 logcat 或崩溃栈。`permission-privacy` 要附上 Manifest，最好同时附上相关代码和商店说明草稿。`upgrade-impact` 要给出 targetSdk、依赖或 Gradle 的前后版本。`package-size` 要附上 APK 或 AAB 的分析结果。`compat-regress` 要说明这一次改了什么，并最好给出 minSdk、targetSdk 和现有机型。`sharp-eye` 要附上技术文章全文或可打开的链接。`project-master` 要给出导入的项目路径，不附则扫当前目录；它会运行 `scripts/scan_project.py`，只读，不改项目文件。
 
 ## 新增一个技能
 

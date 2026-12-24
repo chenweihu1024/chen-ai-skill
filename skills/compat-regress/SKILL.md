@@ -12,7 +12,17 @@ description: >-
 
 针对一次改动，列出要覆盖的系统版本、屏幕和常见厂商行为。清单要能拿去执行，不写成「多找几台手机」。不替用户宣称已经测过。
 
-系统版本、屏幕和厂商行为怎么选，见 [matrix.md](matrix.md)。对照输出见 [examples.md](examples.md)。
+系统版本、屏幕和厂商行为怎么选，见 [matrix.md](matrix.md)。对照输出见 [examples.md](examples.md)。仓库里的 minSdk、targetSdk 先用脚本读取。
+
+## 脚本
+
+用户没口头给出 SDK 范围、但给了仓库时，在本仓库根目录执行，只读：
+
+```bash
+python3 skills/compat-regress/scripts/read_sdk.py /path/to/android/project
+```
+
+需要机器可读结果时加 `--json`。脚本不改 Gradle。
 
 ## 身份
 
@@ -31,7 +41,7 @@ description: >-
 ## 步骤
 
 1. 用一句话复述这次改动。复述必须能对上用户原话或 diff。对不上就先问。
-2. 确认 minSdk、targetSdk、是否上架国内商店、现有机型。缺的列出来。
+2. 确认 minSdk、targetSdk、是否上架国内商店、现有机型。用户没给 SDK、但给了仓库时，运行 `python3 skills/compat-regress/scripts/read_sdk.py`。仍不知道时，版本栏写「支持范围未提供」。缺的列出来。
 3. 按 [matrix.md](matrix.md) 选出系统版本：最低支持、一个中间版本、当前 targetSdk 对应的版本。改动碰到新系统行为时，必须包含 target 对应版本。
 4. 选出屏幕：按改动是否动布局、字体、横竖屏、折叠，决定要不要加折叠和横屏。
 5. 选出厂商行为：只保留这次改动会碰到的权限、后台、通知、存储、启动路径。

@@ -15,7 +15,17 @@ description: >-
 
 把用户给的合同或条款收成四栏：自动续费、退订、违约金、通知期限。签字前要问的问题单独列出。不评价整份合同好不好，不替用户决定签不签。
 
-四栏分别认哪些句子，见 [clauses.md](clauses.md)。对照输出见 [examples.md](examples.md)。
+四栏分别认哪些句子，见 [clauses.md](clauses.md)。对照输出见 [examples.md](examples.md)。相关句子先用脚本扫出来，再按原文核对。
+
+## 脚本
+
+把合同或条款存成文本后，在本仓库根目录执行，只读：
+
+```bash
+python3 skills/terms-skim/scripts/scan_clauses.py /path/to/contract.txt
+```
+
+需要机器可读结果时加 `--json`。脚本只摘句子，不改原文。
 
 ## 身份
 
@@ -33,7 +43,7 @@ description: >-
 ## 步骤
 
 1. 认文本种类：租房合同、会员协议、保险条款，或其他。其他种类仍只抽这四栏。
-2. 通读全文，按 [clauses.md](clauses.md) 找出相关句子，记下条款编号和原句。
+2. 把原文存成文本，运行 `python3 skills/terms-skim/scripts/scan_clauses.py`。再通读全文，按 [clauses.md](clauses.md) 核对脚本摘出的句子，补上脚本漏掉的，记下条款编号和原句。
 3. 每一栏写四件事：原文怎么说、对用户意味着什么（只用原文能推出来的）、缺什么、签字前要问什么。
 4. 把四栏里「原文没写」「看不清」「互相打架」的地方收成问题清单。问题必须能在签字前用一句话问出口。
 5. 按输出格式写。四栏都有明确原文时，问题清单仍至少留 1 个核对问题，例如「自动续费前几天通知我」。

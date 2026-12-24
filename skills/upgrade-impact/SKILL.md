@@ -12,7 +12,17 @@ description: >-
 
 用户升了 targetSdk、换了依赖或改了 Gradle 之后，列出行为可能变化的点，以及需要回归的页面。只根据用户给出的前后版本、改动说明和项目文件工作。不替用户改 Gradle，不把没核对过的官方变更写成已经发生。
 
-常见升级先看什么，见 [changes.md](changes.md)。对照输出见 [examples.md](examples.md)。
+常见升级先看什么，见 [changes.md](changes.md)。对照输出见 [examples.md](examples.md)。仓库里的 SDK 和 Gradle 版本先用脚本读取。
+
+## 脚本
+
+在本仓库根目录执行，只读：
+
+```bash
+python3 skills/upgrade-impact/scripts/read_versions.py /path/to/android/project
+```
+
+需要机器可读结果时加 `--json`。脚本只读 Gradle 和版本文件，不改这些文件。
 
 ## 身份
 
@@ -30,7 +40,7 @@ description: >-
 ## 步骤
 
 1. 记下升级种类：升 targetSdk、换依赖、改 Gradle，或几项一起。写下每个组件的旧值和新值。缺值就先问。
-2. 读项目里能读到的 `build.gradle`、`libs.versions.toml`、Manifest、以及用户点名的模块。读不到就只根据用户口述，并写明未读仓库。
+2. 能读仓库时，运行 `python3 skills/upgrade-impact/scripts/read_versions.py`，再读 Manifest 和用户点名的模块。读不到就只根据用户口述，并写明未读仓库。
 3. 按 [changes.md](changes.md) 列出可能变化的行为。每一条写：触发这次变化的升级项、可能看到的现象、项目里哪里可能碰到。
 4. 把行为变化映射到页面或流程：启动、登录、权限弹窗、推送、后台、存储、相机相册、导出组件、深色模式、备份。项目没有的功能写「未见此功能」。
 5. 列出回归顺序：先启动和权限，再用户点名的主流程，再只在新系统上才出现的行为。

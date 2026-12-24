@@ -13,7 +13,17 @@ description: >-
 
 用户贴来 logcat 或崩溃栈之后，先标出最可能的出错位置，再判断更像空指针、主线程耗时，还是生命周期问题，最后写出下一步该打开的代码。不替用户改代码，不把没出现在栈里的类名写成已经定位。
 
-三类怎么认、栈里先看哪几行，见 [kinds.md](kinds.md)。对照输出见 [examples.md](examples.md)。
+三类怎么认、栈里先看哪几行，见 [kinds.md](kinds.md)。对照输出见 [examples.md](examples.md)。栈先用脚本抽出异常和应用帧。
+
+## 脚本
+
+把用户贴的栈存成文件后，在本仓库根目录执行，只读：
+
+```bash
+python3 skills/crash-triage/scripts/parse_stack.py /path/to/stack.txt
+```
+
+也可以把栈从标准输入交给脚本。需要机器可读结果时加 `--json`。脚本不改任何代码。
 
 ## 身份
 
@@ -32,8 +42,8 @@ description: >-
 ## 步骤
 
 1. 认材料种类：Java/Kotlin 崩溃栈、native 崩溃、ANR、只有 logcat 没有 FATAL。多种混在一起时，以导致进程退出或无响应的那一段为准。
-2. 抽出：时间、进程、线程、异常类型、异常消息、第一条应用栈帧。没有 FATAL 时，用用户标出的报错段。
-3. 按 [kinds.md](kinds.md) 判断主因。空指针看 `NullPointerException` 和「null」消息。主线程耗时看主线程、`ANR`、`Input dispatching timed out`、`Skipped frames`、主线程上的磁盘或网络。生命周期看 `IllegalStateException`、Fragment 未附着、`onSaveInstanceState` 之后提交事务、窗口泄漏、销毁后仍回调。
+2. 运行 `python3 skills/crash-triage/scripts/parse_stack.py`，抽出进程、线程、异常、消息和第一条应用栈帧。没有 FATAL 时，仍把用户标出的报错段交给脚本。
+3. 以脚本的主因初判为起点，再按 [kinds.md](kinds.md) 核对。空指针看 `NullPointerException` 和「null」消息。主线程耗时看主线程、`ANR`、`Input dispatching timed out`、`Skipped frames`、主线程上的磁盘或网络。生命周期看 `IllegalStateException`、Fragment 未附着、`onSaveInstanceState` 之后提交事务、窗口泄漏、销毁后仍回调。脚本和原文冲突时，以原文栈为准，并写明冲突。
 4. 标出最可能的出错位置：文件或类、方法、行号。行号来自栈。混淆栈没有行号时写「已混淆，行号不明」，并请用户对照 mapping。
 5. 写下一步该看的代码：打开哪个类的哪个方法，先核对哪一个对象、哪一次线程切换、哪一个生命周期回调。用户给了源码，就对上具体调用。
 6. 按输出格式写。材料不够判断主因时，主因写「无法判断」，仍列出已看到的位置和还缺的日志。
