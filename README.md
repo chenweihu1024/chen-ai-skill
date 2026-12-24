@@ -18,7 +18,7 @@
 | [package-size](skills/package-size/SKILL.md) | 根据 APK 或 AAB 的分析结果，指出体积涨在哪一类资源或库，以及优先能减的部分。 |
 | [compat-regress](skills/compat-regress/SKILL.md) | 针对一次改动，列出要覆盖的系统版本、屏幕和常见厂商行为。 |
 | [火眼金睛](skills/sharp-eye/SKILL.md) | 凝练一篇技术文章，极致压缩，快速揪出核心问题和核心观点，不揪着发散的技术细节不放。 |
-| [项目大师](skills/project-master/SKILL.md) | 根据导入的项目文件，快速分析主要功能和主要语言分布，判断是 Android、iOS 还是其他类型。抓项目方向，不抓业务细节。扫描用仓库根目录的只读 Python 脚本。 |
+| [项目大师](skills/project-master/SKILL.md) | 输入 `project-master` 或「项目大师」即可启用。先选全量项目读取、核心逻辑分析或语法检查。需要路径时逐级列出目录，直到用户选「开始」。全量读取会说明每个文件夹和文件的作用；核心逻辑分析会讲文件逻辑和关联，并允许追问；语法检查按文件类型做 lint 或核心语法检查。仍会判断项目是 Android、iOS 还是其他类型，并给出主要语言分布。脚本只读。 |
 
 ## 生活类
 
@@ -41,7 +41,7 @@
 | [ai-fullstack-interview](skills/ai-fullstack-interview/SKILL.md) | AI 全栈模拟面试，约 10 题覆盖前端、后端和模型应用。 |
 | [android-interview](skills/android-interview/SKILL.md) | Android 客户端模拟面试，流程与打分相同，题目围绕生命周期、Handler、性能和稳定性。 |
 
-这些技能可以点名，也可以在说到相关事情时自动用上。例如「这篇文章靠谱吗」会用到 `keep-real`，「核对账单」会用到 `bill-check`，「看看这份租房合同」会用到 `terms-skim`，「今天要回哪几条」会用到 `chat-todo`，「还能退吗」会用到 `return-window`，「冰箱不制冷」会用到 `appliance-check`，「我最近主要改动哪些文件」会用到 `keyboard-weather`，「我想面试 Java 后端」会用到对应的面试技能，「检查未提交的改动」会用到 `function-check`，「看看这段崩溃栈」会用到 `crash-triage`，「列一下权限清单」会用到 `permission-privacy`，「升了 targetSdk 要回归什么」会用到 `upgrade-impact`，「包体积涨在哪」会用到 `package-size`，「这次改动要测哪些机型」会用到 `compat-regress`，「火眼金睛」或「这篇文章在说什么」会用到 `sharp-eye`，「项目大师」或「这是什么项目」会用到 `project-master`。`keep-real` 要附上文章。`bill-check` 要附上明细。`terms-skim` 要附上合同或条款原文。`chat-todo` 要附上聊天或短信，并最好说明今天日期。`return-window` 要给出购买或签收日期、平台和商品类型。`appliance-check` 要说明家电和现象。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能开始后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。`function-check` 只看当前工作区还没提交的函数改动，检查完只提醒，不改代码。`crash-triage` 要附上 logcat 或崩溃栈。`permission-privacy` 要附上 Manifest，最好同时附上相关代码和商店说明草稿。`upgrade-impact` 要给出 targetSdk、依赖或 Gradle 的前后版本。`package-size` 要附上 APK 或 AAB 的分析结果。`compat-regress` 要说明这一次改了什么，并最好给出 minSdk、targetSdk 和现有机型。`sharp-eye` 要附上技术文章全文或可打开的链接。`project-master` 要给出导入的项目路径，不附则扫当前目录；它会运行 `scripts/scan_project.py`，只读，不改项目文件。
+这些技能可以点名，也可以在说到相关事情时自动用上。例如「这篇文章靠谱吗」会用到 `keep-real`，「核对账单」会用到 `bill-check`，「看看这份租房合同」会用到 `terms-skim`，「今天要回哪几条」会用到 `chat-todo`，「还能退吗」会用到 `return-window`，「冰箱不制冷」会用到 `appliance-check`，「我最近主要改动哪些文件」会用到 `keyboard-weather`，「我想面试 Java 后端」会用到对应的面试技能，「检查未提交的改动」会用到 `function-check`，「看看这段崩溃栈」会用到 `crash-triage`，「列一下权限清单」会用到 `permission-privacy`，「升了 targetSdk 要回归什么」会用到 `upgrade-impact`，「包体积涨在哪」会用到 `package-size`，「这次改动要测哪些机型」会用到 `compat-regress`，「火眼金睛」或「这篇文章在说什么」会用到 `sharp-eye`，「项目大师」或 `project-master` 会用到 `project-master`。`keep-real` 要附上文章。`bill-check` 要附上明细。`terms-skim` 要附上合同或条款原文。`chat-todo` 要附上聊天或短信，并最好说明今天日期。`return-window` 要给出购买或签收日期、平台和商品类型。`appliance-check` 要说明家电和现象。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能开始后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。`function-check` 只看当前工作区还没提交的函数改动，检查完只提醒，不改代码。`crash-triage` 要附上 logcat 或崩溃栈。`permission-privacy` 要附上 Manifest，最好同时附上相关代码和商店说明草稿。`upgrade-impact` 要给出 targetSdk、依赖或 Gradle 的前后版本。`package-size` 要附上 APK 或 AAB 的分析结果。`compat-regress` 要说明这一次改了什么，并最好给出 minSdk、targetSdk 和现有机型。`sharp-eye` 要附上技术文章全文或可打开的链接。`project-master` 启用后先选三种模式之一。全量项目读取不附路径则看当前目录。核心逻辑分析和语法检查随后提供路径：列出当前目录选项，可进入更深一级，选「开始」后才执行。它会运行 `scripts/list_dir.py`、`scripts/inventory_project.py`、`scripts/scan_project.py` 和 `scripts/syntax_check.py`，只读，不改项目文件。
 
 ## 新增一个技能
 
