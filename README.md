@@ -23,6 +23,11 @@
 | [java-acceptance](skills/java-acceptance/SKILL.md) | 按复述与人眼、三类测试、静态检查、安全、可观测性、灰度回滚，验收任意 Java 改动。 |
 | [kotlin-acceptance](skills/kotlin-acceptance/SKILL.md) | 同样六个维度验收 Kotlin 改动，并额外看空安全、平台类型和协程取消。 |
 | [function-check](skills/function-check/SKILL.md) | 只检查未提交改动里的函数：输入输出是否符合预期，有没有边界问题和会中断运行的异常。只提醒，不改代码。 |
+| [crash-triage](skills/crash-triage/SKILL.md) | 用户贴来 logcat 或崩溃栈后，标出最可能的出错位置，判断是空指针、主线程耗时还是生命周期问题，并写出下一步该看的代码。 |
+| [permission-privacy](skills/permission-privacy/SKILL.md) | 根据 Manifest 和相关代码，列出危险权限、实际使用时机，以及应用商店说明里容易漏写的项。 |
+| [upgrade-impact](skills/upgrade-impact/SKILL.md) | 升 targetSdk、换依赖或改 Gradle 之后，列出行为可能变化的点和需要回归的页面。 |
+| [package-size](skills/package-size/SKILL.md) | 根据 APK 或 AAB 的分析结果，指出体积涨在哪一类资源或库，以及优先能减的部分。 |
+| [compat-regress](skills/compat-regress/SKILL.md) | 针对一次改动，列出要覆盖的系统版本、屏幕和常见厂商行为。 |
 
 ## 面试类
 
@@ -34,7 +39,7 @@
 | [ai-fullstack-interview](skills/ai-fullstack-interview/SKILL.md) | AI 全栈模拟面试，约 10 题覆盖前端、后端和模型应用。 |
 | [android-interview](skills/android-interview/SKILL.md) | Android 客户端模拟面试，流程与打分相同，题目围绕生命周期、Handler、性能和稳定性。 |
 
-这些技能可以点名，也可以在说到相关事情时自动用上。例如「这篇文章靠谱吗」会用到 `keep-real`，「核对账单」会用到 `bill-check`，「看看这份租房合同」会用到 `terms-skim`，「今天要回哪几条」会用到 `chat-todo`，「还能退吗」会用到 `return-window`，「冰箱不制冷」会用到 `appliance-check`，「我最近主要改动哪些文件」会用到 `keyboard-weather`，「我想面试 Java 后端」会用到对应的面试技能，「检查未提交的改动」会用到 `function-check`。`keep-real` 要附上文章。`bill-check` 要附上明细。`terms-skim` 要附上合同或条款原文。`chat-todo` 要附上聊天或短信，并最好说明今天日期。`return-window` 要给出购买或签收日期、平台和商品类型。`appliance-check` 要说明家电和现象。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能开始后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。`function-check` 只看当前工作区还没提交的函数改动，检查完只提醒，不改代码。
+这些技能可以点名，也可以在说到相关事情时自动用上。例如「这篇文章靠谱吗」会用到 `keep-real`，「核对账单」会用到 `bill-check`，「看看这份租房合同」会用到 `terms-skim`，「今天要回哪几条」会用到 `chat-todo`，「还能退吗」会用到 `return-window`，「冰箱不制冷」会用到 `appliance-check`，「我最近主要改动哪些文件」会用到 `keyboard-weather`，「我想面试 Java 后端」会用到对应的面试技能，「检查未提交的改动」会用到 `function-check`，「看看这段崩溃栈」会用到 `crash-triage`，「列一下权限清单」会用到 `permission-privacy`，「升了 targetSdk 要回归什么」会用到 `upgrade-impact`，「包体积涨在哪」会用到 `package-size`，「这次改动要测哪些机型」会用到 `compat-regress`。`keep-real` 要附上文章。`bill-check` 要附上明细。`terms-skim` 要附上合同或条款原文。`chat-todo` 要附上聊天或短信，并最好说明今天日期。`return-window` 要给出购买或签收日期、平台和商品类型。`appliance-check` 要说明家电和现象。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能开始后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。`function-check` 只看当前工作区还没提交的函数改动，检查完只提醒，不改代码。`crash-triage` 要附上 logcat 或崩溃栈。`permission-privacy` 要附上 Manifest，最好同时附上相关代码和商店说明草稿。`upgrade-impact` 要给出 targetSdk、依赖或 Gradle 的前后版本。`package-size` 要附上 APK 或 AAB 的分析结果。`compat-regress` 要说明这一次改了什么，并最好给出 minSdk、targetSdk 和现有机型。
 
 ## 新增一个技能
 
