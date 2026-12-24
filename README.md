@@ -1,23 +1,40 @@
 # chen-ai-skill
 
-后续开发的 Agent Skills 放在这个仓库。一个技能一个目录：`skills/<name>/SKILL.md`。
+这是一些可能用到的技能仓库。一个技能一个目录：`skills/<name>/SKILL.md`。
 
-## 已有技能
+在AI时代潮流下编码能力不再是硬核瓶颈，能够利用AI赋能，解决实际的业务/生活问题，才是AI时代下要不断思考的命题。
+
+## 生活类
 
 | 技能 | 做什么 |
 | --- | --- |
 | [keep-real](skills/keep-real/SKILL.md) | 把一篇文章里的大观点按权威材料重新看一遍。情绪句单独标出。每个大观点标明合理或不合理，并写上原因和出处。 |
+| [bill-check](skills/bill-check/SKILL.md) | 核对外卖、水电、信用卡、医院收费等明细。标出重复扣款、未点项目、和上次差太多的金额，并写出该找谁、要准备哪些凭证。医院收费只做信息整理，不能替代医生、收费处或医保部门的意见。 |
+| [terms-skim](skills/terms-skim/SKILL.md) | 速读租房合同、会员协议、保险条款。只抽出自动续费、退订、违约金、通知期限，并给出签字前要问的问题。只做信息整理，不能替代律师、出租方、平台或保险公司的意见。 |
+| [chat-todo](skills/chat-todo/SKILL.md) | 从微信或短信里抽出谁答应了什么、截止日期、还缺什么材料，整理成今天要回的几条。 |
+| [return-window](skills/return-window/SKILL.md) | 按购买日期、平台、商品类型，算出还能不能退、要不要保留包装和发票、超时后还能走哪条路。只做信息整理，不能替代平台、商家或消费者协会的意见。 |
+| [appliance-check](skills/appliance-check/SKILL.md) | 冰箱不制冷、洗衣机不排水等故障，只给断电后能做的安全检查，并写明什么情况必须停手找维修。不教拆机，不给危险操作。 |
+
+## 开发技术类
+
+| 技能 | 做什么 |
+| --- | --- |
 | [keyboard-weather](skills/keyboard-weather/SKILL.md) | 用回滚、夜里提交和反复改动给仓库出一份键盘天气预报，指出哪条需求、哪个文件、哪组改动太密，需要先审视再动手。 |
 | [java-acceptance](skills/java-acceptance/SKILL.md) | 按复述与人眼、三类测试、静态检查、安全、可观测性、灰度回滚，验收任意 Java 改动。 |
 | [kotlin-acceptance](skills/kotlin-acceptance/SKILL.md) | 同样六个维度验收 Kotlin 改动，并额外看空安全、平台类型和协程取消。 |
+| [function-check](skills/function-check/SKILL.md) | 只检查未提交改动里的函数：输入输出是否符合预期，有没有边界问题和会中断运行的异常。只提醒，不改代码。 |
+
+## 面试类
+
+| 技能 | 做什么 |
+| --- | --- |
 | [java-backend-interview](skills/java-backend-interview/SKILL.md) | Java 后端模拟面试。先选校招、3 年或 5 年，可附简历，约 10 题后可选算法，再按 60/40 打分。 |
 | [ai-agent-interview](skills/ai-agent-interview/SKILL.md) | AI Agent 开发模拟面试，流程与打分相同，题目围绕 Agent、RAG 和工具调用。 |
 | [frontend-interview](skills/frontend-interview/SKILL.md) | 前端模拟面试，流程与打分相同，题目围绕 JavaScript、浏览器、框架和工程化。 |
 | [ai-fullstack-interview](skills/ai-fullstack-interview/SKILL.md) | AI 全栈模拟面试，约 10 题覆盖前端、后端和模型应用。 |
 | [android-interview](skills/android-interview/SKILL.md) | Android 客户端模拟面试，流程与打分相同，题目围绕生命周期、Handler、性能和稳定性。 |
-| [function-check](skills/function-check/SKILL.md) | 只检查未提交改动里的函数：输入输出是否符合预期，有没有边界问题和会中断运行的异常。只提醒，不改代码。 |
 
-这些技能可以点名，也可以在说到相关事情时自动用上。例如「这篇文章靠谱吗」会用到 `keep-real`，「我最近主要改动哪些文件」会用到 `keyboard-weather`，「我想面试 Java 后端」会用到对应的面试技能，「检查未提交的改动」会用到 `function-check`。`keep-real` 要附上文章。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能开始后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。`function-check` 只看当前工作区还没提交的函数改动，检查完只提醒，不改代码。
+这些技能可以点名，也可以在说到相关事情时自动用上。例如「这篇文章靠谱吗」会用到 `keep-real`，「核对账单」会用到 `bill-check`，「看看这份租房合同」会用到 `terms-skim`，「今天要回哪几条」会用到 `chat-todo`，「还能退吗」会用到 `return-window`，「冰箱不制冷」会用到 `appliance-check`，「我最近主要改动哪些文件」会用到 `keyboard-weather`，「我想面试 Java 后端」会用到对应的面试技能，「检查未提交的改动」会用到 `function-check`。`keep-real` 要附上文章。`bill-check` 要附上明细。`terms-skim` 要附上合同或条款原文。`chat-todo` 要附上聊天或短信，并最好说明今天日期。`return-window` 要给出购买或签收日期、平台和商品类型。`appliance-check` 要说明家电和现象。`keyboard-weather` 可附上仓库路径和天数，不附则看当前仓库最近 14 天。`java-acceptance` 和 `kotlin-acceptance` 要附上要验收的功能或文件，不附则看当前分支的改动。五份面试技能开始后，先选岗位难度，再决定是否提供简历。出题前会确认有没有 AI、Agent 或 LLM 相关经验。`function-check` 只看当前工作区还没提交的函数改动，检查完只提醒，不改代码。
 
 ## 新增一个技能
 
